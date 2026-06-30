@@ -1,4 +1,5 @@
 <div align="center">
+<sub> for lullaby, still wip! </sub>
 <img src="https://github.com/shinjupaw/Lucallislullaby/blob/4642dcf61c5782524a445e377fd3f6ec79257285/Untitled263_20260628231801.png" alt="Description" width="1500">
 
 &emsp;
